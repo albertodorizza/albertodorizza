@@ -9,6 +9,7 @@
 
 I am a PhD student in Emerging Digital Technologies at Scuola Superiore Sant'Anna (Pisa), working on robust and trustworthy deep learning for medical imaging. I want AI to be reliable, secure and good for people.
 
+- 🏥 Member of the EU Horizon Europe project [AIRCARE](https://aircareproject.eu/) (AI-Augmented Robotics for CAncer point of caRE)
 - 🎓 MSc in Computer Engineering, AI and Robotics (110/110 cum laude) and BSc in Computer Engineering, University of Padua
 - 🤝 Pisa Local Team Lead at AI Safety for Italy (AIS4I)
 - 🧑‍🏫 Guest lecturer in the PhD course "Robust and Secure AI" (Explainable, Fairness & Ethical AI; LLM Foundations)
