@@ -7,7 +7,7 @@
 
 ## 👋 About me
 
-I am a PhD student in Emerging Digital Technologies at Scuola Superiore Sant'Anna (Pisa), working on robust and trustworthy deep learning for medical imaging within the EU Horizon Europe project AIRCARE (AI and robotics for cancer care). I want AI to be reliable, secure and good for people.
+I am a PhD student in Emerging Digital Technologies at Scuola Superiore Sant'Anna (Pisa), working on robust and trustworthy deep learning for medical imaging. I want AI to be reliable, secure and good for people.
 
 - 🎓 MSc in Computer Engineering, AI and Robotics (110/110 cum laude) and BSc in Computer Engineering, University of Padua
 - 🤝 Pisa Local Team Lead at AI Safety for Italy (AIS4I)
@@ -32,4 +32,5 @@ Robust deep learning, medical imaging, LLM security, multimodal models, fairness
 ## 📫 Connect
 
 - LinkedIn: [albertodorizza](https://www.linkedin.com/in/albertodorizza)
+- Google Scholar: [Alberto Dorizza](https://scholar.google.com/citations?user=mZdoxOgAAAAJ&hl=it)
 - Email: alberto.dorizza@gmail.com

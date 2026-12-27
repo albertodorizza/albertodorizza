@@ -72,13 +72,13 @@ text, tspan {white-space: pre;}
 <tspan x="390" y="30">alberto@dorizza</tspan> -————————————————————————————————————————-—-
 <tspan x="390" y="50" class="cc">. </tspan><tspan class="key">Role</tspan>:<tspan class="cc"> ........... </tspan><tspan class="value">PhD Student @ Scuola Superiore Sant'Anna</tspan>
 <tspan x="390" y="70" class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc" id="age_data_dots"> ...................... </tspan><tspan class="value" id="age_data">26 years, 2 months, 15 days</tspan>
-<tspan x="390" y="90" class="cc">. </tspan><tspan class="key">Program</tspan>:<tspan class="cc"> ................... </tspan><tspan class="value">Emerging Digital Technologies</tspan>
+<tspan x="390" y="90" class="cc">. </tspan><tspan class="key">PhD program</tspan>:<tspan class="cc"> ............... </tspan><tspan class="value">Emerging Digital Technologies</tspan>
 <tspan x="390" y="110" class="cc">. </tspan><tspan class="key">Project</tspan>:<tspan class="cc"> ..................... </tspan><tspan class="value">AIRCARE (EU Horizon Europe)</tspan>
 <tspan x="390" y="130" class="cc">. </tspan><tspan class="key">Community</tspan>:<tspan class="cc"> .................. </tspan><tspan class="value">Pisa Local Team Lead @ AIS4I</tspan>
 <tspan x="390" y="150" class="cc">. </tspan><tspan class="key">Based in</tspan>:<tspan class="cc"> .................................... </tspan><tspan class="value">Pisa, Italy</tspan>
 <tspan x="390" y="170" class="cc">. </tspan>
 <tspan x="390" y="190" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Programming</tspan>:<tspan class="cc"> ... </tspan><tspan class="value">Python, C/C++, Java, Go, MATLAB</tspan>
-<tspan x="390" y="210" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Real</tspan>:<tspan class="cc"> ................ </tspan><tspan class="value">Italian, English, Chinese</tspan>
+<tspan x="390" y="210" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Real</tspan>:<tspan class="cc"> ......................... </tspan><tspan class="value">Italian, English</tspan>
 <tspan x="390" y="230" class="cc">. </tspan><tspan class="key">Tools</tspan>:<tspan class="cc"> ........... </tspan><tspan class="value">PyTorch, Keras, NumPy, OpenCV, ROS, Git</tspan>
 <tspan x="390" y="250" class="cc">. </tspan>
 <tspan x="390" y="270" class="cc">. </tspan><tspan class="key">Research</tspan>:<tspan class="cc"> .......... </tspan><tspan class="value">Robust deep learning, medical imaging</tspan>
