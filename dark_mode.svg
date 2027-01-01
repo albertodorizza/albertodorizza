@@ -71,7 +71,7 @@ text, tspan {white-space: pre;}
 <text x="390" y="30" fill="#c9d1d9">
 <tspan x="390" y="30">alberto@dorizza</tspan> -————————————————————————————————————————-—-
 <tspan x="390" y="50" class="cc">. </tspan><tspan class="key">Role</tspan>:<tspan class="cc"> ........... </tspan><tspan class="value">PhD Student @ Scuola Superiore Sant'Anna</tspan>
-<tspan x="390" y="70" class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc" id="age_data_dots"> ...................... </tspan><tspan class="value" id="age_data">26 years, 2 months, 19 days</tspan>
+<tspan x="390" y="70" class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc" id="age_data_dots"> ...................... </tspan><tspan class="value" id="age_data">26 years, 2 months, 20 days</tspan>
 <tspan x="390" y="90" class="cc">. </tspan><tspan class="key">PhD program</tspan>:<tspan class="cc"> ............... </tspan><tspan class="value">Emerging Digital Technologies</tspan>
 <tspan x="390" y="110" class="cc">. </tspan><tspan class="key">Community</tspan>:<tspan class="cc"> .................. </tspan><tspan class="value">Pisa Local Team Lead @ AIS4I</tspan>
 <tspan x="390" y="130" class="cc">. </tspan><tspan class="key">Based in</tspan>:<tspan class="cc"> .................................... </tspan><tspan class="value">Pisa, Italy</tspan>
